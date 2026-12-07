@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm Ethan</h1>
 <h3 align="center">I'm currently a 4th Year Engineering/Game Programming Student at Isart Digital Paris</h3>
 
-- 📋 I am currently working on [Kayou Suite](https://github.com/Kayou-Corporation), a custom 3D Game Engine based on c++23 and Vulkan, and also an ***Third Person Action/Adventure** game using Unreal Engine 5.7.4, on Playstation 5 Pro***
+- 📋 I am currently working on [Kayou Suite](https://github.com/Kayou-Corporation), a custom 3D Game Engine based on c++23 and Vulkan, and also a ***Third Person Action/Adventure** game using Unreal Engine 5.7.4, on Playstation 5 Pro***
 
 - 🧠 As of right now, I am (mainly) learning about **C, C++, C#, Gameplay programming and Game Engine development**
 
